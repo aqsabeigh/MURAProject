@@ -1,0 +1,26 @@
+MURA EfficientNetB0 — Final Results
+=============================================
+
+Train : 29,746 (balanced, no augmentation)
+Test  : 2,992  (holdout)
+Epochs ran : 29  (early stop)
+
+Accuracy    : 77.37%
+ROC AUC     : 0.8474
+Avg Prec    : 0.8651
+Macro F1    : 0.7737
+Sensitivity : 75.60%
+Specificity : 79.14%
+
+Confusion Matrix:
+[[1184  312]
+ [ 365 1131]]
+
+              precision    recall  f1-score   support
+
+Non-Severity       0.76      0.79      0.78      1496
+    Severity       0.78      0.76      0.77      1496
+
+    accuracy                           0.77      2992
+   macro avg       0.77      0.77      0.77      2992
+weighted avg       0.77      0.77      0.77      2992

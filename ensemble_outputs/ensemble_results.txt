@@ -1,0 +1,32 @@
+MURA — Ensemble Model Results
+=============================================
+
+Models : MobileNetV2, EfficientNetB0, VGG16, ViT-B/16
+Strategy : Simple Average
+
+Individual Model AUCs:
+  MobileNetV2     : 0.8335
+  EfficientNetB0  : 0.8469
+  VGG16           : 0.8144
+  ViT-B/16        : 0.8426
+
+Ensemble:
+  Accuracy    : 79.61%
+  ROC AUC     : 0.8689
+  Avg Prec    : 0.8838
+  Macro F1    : 0.7960
+  Sensitivity : 77.27%
+  Specificity : 81.95%
+
+Confusion Matrix:
+[[1226  270]
+ [ 340 1156]]
+
+              precision    recall  f1-score   support
+
+Non-Severity       0.78      0.82      0.80      1496
+    Severity       0.81      0.77      0.79      1496
+
+    accuracy                           0.80      2992
+   macro avg       0.80      0.80      0.80      2992
+weighted avg       0.80      0.80      0.80      2992

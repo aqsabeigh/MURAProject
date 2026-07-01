@@ -1,0 +1,26 @@
+MURA ViT-B/16 — Final Results
+=============================================
+
+Train : 29,746 (balanced, no augmentation)
+Test  : 2,992  (holdout)
+Epochs ran : 19  (early stop)
+
+Accuracy    : 76.74%
+ROC AUC     : 0.8426
+Avg Prec    : 0.8587
+Macro F1    : 0.7660
+Sensitivity : 69.18%
+Specificity : 84.29%
+
+Confusion Matrix:
+[[1261  235]
+ [ 461 1035]]
+
+              precision    recall  f1-score   support
+
+Non-Severity       0.73      0.84      0.78      1496
+    Severity       0.81      0.69      0.75      1496
+
+    accuracy                           0.77      2992
+   macro avg       0.77      0.77      0.77      2992
+weighted avg       0.77      0.77      0.77      2992
